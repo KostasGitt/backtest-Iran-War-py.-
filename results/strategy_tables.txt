@@ -2,16 +2,16 @@
 === Crude oil (WTI futures) (CL=F) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.008       0.425   0.018        -0.393
+Buy & hold                0.004       0.425   0.010        -0.393
 Trend (long/cash)        -0.027       0.343  -0.079        -0.385
-Trend (long/short)       -0.118       0.425  -0.277        -0.500
-Short & hold             -0.172       0.425  -0.404        -0.618
+Trend (long/short)       -0.115       0.425  -0.270        -0.500
+Short & hold             -0.169       0.425  -0.398        -0.618
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.319       0.632   0.505        -0.393
+Buy & hold                0.304       0.632   0.481        -0.393
 Trend (long/cash)         0.332       0.554   0.599        -0.291
-Trend (long/short)        0.226       0.632   0.358        -0.367
-Short & hold             -0.491       0.632  -0.778        -0.482
+Trend (long/short)        0.239       0.632   0.379        -0.367
+Short & hold             -0.486       0.632  -0.769        -0.482
 
 === US energy stocks (XLE) ===
 Full period:
