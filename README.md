@@ -19,5 +19,5 @@ This project describes what happened in one episode. It does not prove any tradi
 - **Oil data is a futures series.** `CL=F` is stitched together as contracts expire, which can create small artificial jumps.
 - **Sharpe ratios assume a 0% risk-free rate,** which flatters them slightly.
 - **ETF proxies are imperfect.** ITA holds broad aerospace and defence companies, including commercial aerospace that suffers when oil spikes, so it may not capture a pure "defence rally". GLD is a gold ETF, not spot gold.
-- **Surprising gold result.** Gold fell about [-0.291%] after the war began, against the usual safe-haven expectation. It had rallied strongly beforehand, and I have not tested why it fell.
+- **Surprising gold result.** Gold fell about [29.1%] after the war began, against the usual safe-haven expectation. It had rallied strongly beforehand, and I have not tested why it fell.
 - **Built with AI assistance.** I reviewed the code and can explain each part.
