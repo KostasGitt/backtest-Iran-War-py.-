@@ -2,69 +2,69 @@
 === Crude oil (WTI futures) (CL=F) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.004       0.425   0.010        -0.393
+Buy & hold                0.014       0.425   0.033        -0.393
 Trend (long/cash)        -0.027       0.343  -0.079        -0.385
-Trend (long/short)       -0.115       0.425  -0.270        -0.500
-Short & hold             -0.169       0.425  -0.398        -0.618
+Trend (long/short)       -0.123       0.425  -0.290        -0.500
+Short & hold             -0.177       0.425  -0.416        -0.618
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.304       0.632   0.481        -0.393
-Trend (long/cash)         0.332       0.554   0.599        -0.291
-Trend (long/short)        0.239       0.632   0.379        -0.367
-Short & hold             -0.486       0.632  -0.769        -0.482
+Buy & hold                0.350       0.633   0.554        -0.393
+Trend (long/cash)         0.334       0.555   0.601        -0.291
+Trend (long/short)        0.201       0.633   0.317        -0.367
+Short & hold             -0.504       0.633  -0.797        -0.482
 
 === US energy stocks (XLE) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.160       0.225   0.711        -0.201
+Buy & hold                0.161       0.225   0.712        -0.201
 Trend (long/cash)        -0.033       0.173  -0.190        -0.327
 Trend (long/short)       -0.211       0.225  -0.937        -0.550
 Short & hold             -0.181       0.225  -0.803        -0.518
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.193       0.238   0.813        -0.150
+Buy & hold                0.195       0.239   0.816        -0.150
 Trend (long/cash)         0.001       0.200   0.003        -0.179
-Trend (long/short)       -0.175       0.238  -0.735        -0.266
-Short & hold             -0.208       0.238  -0.875        -0.262
+Trend (long/short)       -0.176       0.238  -0.737        -0.266
+Short & hold             -0.209       0.239  -0.876        -0.262
 
 === US defence stocks (ITA) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.235       0.215   1.092        -0.215
-Trend (long/cash)         0.125       0.158   0.791        -0.157
+Buy & hold                0.235       0.215   1.093        -0.215
+Trend (long/cash)         0.125       0.158   0.792        -0.157
 Trend (long/short)        0.003       0.215   0.015        -0.294
-Short & hold             -0.227       0.215  -1.055        -0.557
+Short & hold             -0.227       0.215  -1.056        -0.557
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold               -0.115       0.252  -0.457        -0.215
-Trend (long/cash)        -0.118       0.154  -0.770        -0.157
-Trend (long/short)       -0.156       0.252  -0.618        -0.213
-Short & hold              0.061       0.252   0.242        -0.189
+Buy & hold               -0.116       0.253  -0.459        -0.215
+Trend (long/cash)        -0.119       0.154  -0.771        -0.157
+Trend (long/short)       -0.156       0.252  -0.620        -0.213
+Short & hold              0.061       0.253   0.243        -0.189
 
 === Gold (GLD) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.218       0.230   0.947        -0.349
-Trend (long/cash)         0.242       0.188   1.285        -0.139
-Trend (long/short)        0.244       0.230   1.061        -0.161
-Short & hold             -0.222       0.230  -0.962        -0.628
+Buy & hold                0.218       0.231   0.948        -0.349
+Trend (long/cash)         0.242       0.189   1.286        -0.139
+Trend (long/short)        0.245       0.231   1.062        -0.161
+Short & hold             -0.222       0.231  -0.962        -0.628
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold               -0.361       0.266  -1.354        -0.341
-Trend (long/cash)        -0.119       0.124  -0.960        -0.105
-Trend (long/short)        0.148       0.267   0.554        -0.119
-Short & hold              0.456       0.266   1.713        -0.153
+Buy & hold               -0.362       0.267  -1.356        -0.341
+Trend (long/cash)        -0.120       0.124  -0.962        -0.105
+Trend (long/short)        0.149       0.268   0.556        -0.119
+Short & hold              0.459       0.267   1.720        -0.153
 
 === S&P 500 (SPY) ===
 Full period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.156       0.163   0.953        -0.188
+Buy & hold                0.156       0.163   0.954        -0.188
 Trend (long/cash)         0.053       0.105   0.504        -0.121
 Trend (long/short)       -0.056       0.164  -0.341        -0.268
-Short & hold             -0.157       0.163  -0.965        -0.420
+Short & hold             -0.158       0.163  -0.965        -0.420
 War period:
                     Ann. return  Volatility  Sharpe  Max drawdown
-Buy & hold                0.113       0.160   0.705        -0.115
+Buy & hold                0.114       0.161   0.707        -0.115
 Trend (long/cash)        -0.019       0.109  -0.172        -0.121
-Trend (long/short)       -0.147       0.161  -0.911        -0.233
-Short & hold             -0.124       0.160  -0.775        -0.200
+Trend (long/short)       -0.148       0.162  -0.913        -0.233
+Short & hold             -0.125       0.161  -0.777        -0.200

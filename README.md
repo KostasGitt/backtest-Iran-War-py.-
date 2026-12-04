@@ -29,8 +29,8 @@ Trend strategies vs buy-and-hold
 Full period, annualised return / max drawdown:
 
 Asset	Buy & hold	Trend (long/cash)
-Oil	0.8% / -39.3%	-2.7% / -38.5%
-Energy (XLE)	16.0% / -20.1%	-3.3% / -32.7%
+Oil	1.4% / -39.3%	-2.7% / -38.5%
+Energy (XLE)	16.1% / -20.1%	-3.3% / -32.7%
 Defence (ITA)	23.5% / -21.5%	12.5% / -15.7%
 Gold (GLD)	21.8% / -34.9%	24.2% / -13.9%
 S&P 500	15.6% / -18.8%	5.3% / -12.1%

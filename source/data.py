@@ -13,12 +13,13 @@ TICKERS = {
     "SPY": "S&P 500",
 }
 
-START = "2024-01-01"          # long pre-war history for a fair baseline
+START = "2024-01-01"   
+END = "2026-12-04"            # yfinance excludes this day, so data ends 3 Dec       # long pre-war history for a fair baseline
 WAR_START = "2026-02-28"      # US-Israel strikes on Iran begin
 CACHE = Path("data/prices.csv")
 
 
-def download_prices(start=START, end=None, use_cache=True):
+def download_prices(start=START, end=END, use_cache=True):
     """Return a DataFrame of daily closing prices, one column per ticker."""
     if use_cache and CACHE.exists():
         return pd.read_csv(CACHE, index_col=0, parse_dates=True)
